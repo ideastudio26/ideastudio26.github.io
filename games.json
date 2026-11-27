@@ -2,27 +2,41 @@
   {
     "title": "تطبيق مخيمي",
     "category": "تطبيقات",
-    "tags": [
-      "جديد",
-      "تطبيقات",
-      "أندرويد"
-    ],
+    "tags": ["جديد", "تطبيقات", "أندرويد"],
     "link": "https://github.com/ideastudio26/ideastudio-apps/releases/download/V1.mycamp/Mycamp.apk",
     "image": "https://ideastudio26.github.io/makhimi-icon.png",
+    "developer": "IDEA STUDIO",
     "description": "",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "size": "71M",
+    "updated": "",
+    "screenshots": [],
+    "updates": [
+      {
+        "version": "1.0.0",
+        "date": "12/11/2026",
+        "notes": []
+      }
+    ]
   },
   {
     "title": "تطبيق بضاعتي",
     "category": "تطبيقات",
-    "tags": [
-      "جديد",
-      "تطبيقات",
-      "أندرويد"
-    ],
+    "tags": ["جديد", "تطبيقات", "أندرويد"],
     "link": "https://github.com/ideastudio26/ideastudio-apps/releases/download/V1.3_bidaati/Bidaati.apk",
     "image": "https://ideastudio26.github.io/Bida3ti-icon.png",
-    "description": "",
-    "version": "1.3.0"
+    "developer": "IDEA STUDIO",
+    "description": "بضاعتي نظام محاسبة كامل ومن خلاله تستطيع معرفة :\n● مخزونك 📦\n● ديونك 🧾\n● فواتيرك 📋\n● أرباحك 💵\n● مصاريفك 💸\n\nوتستطيع تسجيل البضاعة من خلال قراءة الباركود الخاص بالمنتجات.\nقراءة الباركود عند البيع تكفي لمعرفة ديونك ومصاريفك وبيعك.\nقراءة باركود صغيرة بتريحك بعدين.",",
+    "version": "1.3.0",
+    "size": "70M",
+    "updated": "",
+    "screenshots": [],
+    "updates": [
+      {
+        "version": "1.3.0",
+        "date": "24/11/2026",
+        "notes": []
+      }
+    ]
   }
 ]
