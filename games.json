@@ -2,35 +2,18 @@
   {
     "title": "تطبيق مخيمي",
     "category": "تطبيقات",
-    "tags": [
-      "جديد",
-      "تطبيقات",
-      "أندرويد"
-    ],
+    "tags": ["جديد", "تطبيقات", "أندرويد"],
     "link": "https://github.com/ideastudio26/ideastudio-apps/releases/download/V1.mycamp/Mycamp.apk",
     "image": "https://ideastudio26.github.io/makhimi-icon.png",
-    "description": "تطبيق يسهل على إدارة كل مخيم داخل قطاع غزة انشاء توزيعات منظمة وصناعة بطاقة مخصص لكل نازح والاعتماد عليها في التوزيع.",
+    "description": "",
     "version": "1.0.0"
   },
   {
     "title": "تطبيق بضاعتي",
     "category": "تطبيقات",
-    "tags": [
-      "جديد",
-      "تطبيقات",
-      "أندرويد"
-    ],
+    "tags": ["جديد", "تطبيقات", "أندرويد"],
     "link": "https://github.com/ideastudio26/ideastudio-apps/releases/download/V1.3_bidaati/Bidaati.apk",
     "image": "https://ideastudio26.github.io/Bida3ti-icon.png",
-    "description": "بضاعتي نظام محاسبة كامل و من خلاله تستطيع معرفة :
-● مخزونك 📦
-● ديونك 🧾
-● فواتيرك 📋
-● ارباحك 💵
-● مصاريفك 💸
-و تستطيع تسجيل البضاعة من خلال قراءة الباركود الخاص بالمنتجات 
-قراءة الباركود عند البيع تكفي لمعرفة ديونك و مصاريفك و بيعك
-قراءة باركود صغيرة بتريحك بعدين",
-    "version": "1.3"
+    "description": ""
   }
 ]
