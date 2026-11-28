@@ -6,7 +6,7 @@
     "link": "https://github.com/ideastudio26/ideastudio-apps/releases/download/V1.mycamp/Mycamp.apk",
     "image": "https://ideastudio26.github.io/makhimi-icon.png",
     "developer": "IDEA STUDIO",
-    "description": "",
+    "description": "مخيمي تطبيق بنظم الك مخيمك",
     "version": "1.0.0",
     "size": "71M",
     "updated": "12/11/2026",
@@ -31,7 +31,13 @@
     "version": "1.3.0",
     "size": "70M",
     "updated": "24/11/2026",
-    "screenshots": [],
+    "screenshots": [
+  "https://ideastudio26.github.io/bidaati-1.jpg",
+  "https://ideastudio26.github.io/bidaati-2.jpg",
+  "https://ideastudio26.github.io/bidaati-3.jpg",
+  "https://ideastudio26.github.io/bidaati-4.jpg",
+  "https://ideastudio26.github.io/bidaati-5.jpg"
+],
     "updates": [
       {
         "version": "1.3.0",
